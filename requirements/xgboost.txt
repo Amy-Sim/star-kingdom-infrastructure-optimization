@@ -1,0 +1,5 @@
+# Benchmark environment recorded with CPython 3.14.4.
+numpy==2.5.1
+pandas==3.0.3
+scikit-learn==1.9.0
+xgboost==3.4.1

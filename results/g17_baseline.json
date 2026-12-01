@@ -1,0 +1,10 @@
+{
+  "sha256": "47a960a0cec73ee2abd1bb5df61891b66f64eca4a05f114e76a25e9b7a6dd86b",
+  "uncovered_iron": 0,
+  "rows": 59117,
+  "completion_year": 2045,
+  "skipped_units": 37314,
+  "construction_cost_no_future_leaks": 185394202.26,
+  "recorded_public_score": 79168928.88,
+  "cost_model_version": "2026-10-26-area-exponent"
+}

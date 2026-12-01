@@ -1,0 +1,2 @@
+# The benchmark checks the original source bytes before execution.
+src/models/xgboost_predictions.py -text

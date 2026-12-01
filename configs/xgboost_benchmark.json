@@ -1,0 +1,64 @@
+{
+  "features": [
+    "material",
+    "surface",
+    "pipe_length",
+    "pipe_age"
+  ],
+  "parameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "scale_pos_weight": 10,
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "random_state": 440,
+    "n_jobs": 4
+  },
+  "test_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "sklearn": "1.9.0",
+    "xgboost": "3.4.1"
+  },
+  "calibration": "LogisticRegression on clipped probability logits; preceding year; frozen estimator",
+  "output_rows": 138833,
+  "contributor": "Amy Sim",
+  "source_sha256": "199ead59d20f6a91566e291ebd05345715c396bc51dc26554df1824e62026b9f",
+  "input_sha256": {
+    "LF": "f7a37ed1ff5f61e66f08de039fca9252d0d4ddef77ebeb0c145687bb3bdc4b74",
+    "CRLF": "f39b7a3e9beb4955ac4f59a77e80d668ef0ea681b013f9cd8aaa259d86161015"
+  },
+  "prediction_columns": [
+    "pipe_id",
+    "year",
+    "y_true",
+    "predicted_probability"
+  ],
+  "metric_columns": [
+    "probability_type",
+    "test_year",
+    "train_start",
+    "train_end",
+    "calibration_year",
+    "training_rows",
+    "test_rows",
+    "actual_leaks",
+    "expected_leaks",
+    "mean_probability",
+    "actual_leak_rate",
+    "brier_score",
+    "log_loss",
+    "average_precision"
+  ],
+  "raw_training": "All years before the test year",
+  "calibrated_training": "Train through test year minus two; fit preceding-year logistic calibration on logits clipped at 1e-7; hold the estimator fixed for the test year",
+  "source": "src/models/xgboost_predictions.py"
+}

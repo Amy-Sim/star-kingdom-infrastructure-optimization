@@ -1,0 +1,9 @@
+# Verified with CPython 3.14.4 on Windows x64.
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+numba==0.66.0
+llvmlite==0.48.0
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

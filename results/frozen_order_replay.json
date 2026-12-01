@@ -1,0 +1,46 @@
+{
+  "experiment": "02_OVERLAP_CREDIT frozen construction-order replay",
+  "python": "3.14.4",
+  "platform": "Windows x64",
+  "requirements": "requirements/replay.txt",
+  "command": [
+    "python",
+    "-B",
+    "scripts/replay_order.py",
+    "--data-dir",
+    "<authorized-raw-dir>",
+    "--bundle-dir",
+    "<authorized-joint-order-bundle>",
+    "--output-dir",
+    "<fresh-output-dir>"
+  ],
+  "verified_runtime_seconds": 7.1278650999302045,
+  "exit_code": 0,
+  "stderr_empty": true,
+  "input_sha256": {
+    "data/pipes.csv": "f849cbede7693f1924f3dd03e1a522e87418d0dc6fe9527acb69d85483ea74a2",
+    "data/train.csv": "a062e6af1d13eade4c85edda2a1704f18b18a15ec5f1e80800769f8a48712189"
+  },
+  "script_and_recipe_sha256": {
+    "reproduce.py": "2bb1f263b37a64176bb590432e239449acd4c46cd3dc4612ce988b509618a797",
+    "recipe.json": "7f543eac86482670587f0881c7ccb57a8bf585962a3612a237acf9690827d149"
+  },
+  "output_sha256": {
+    "submission_2027.csv": "5c092bfa45a3872bad57830e8be16f28a36bfb430f2021f2fb4d04ecad47d7e4",
+    "work_units_ranked.csv": "02ca9e812ab3c92c2926abc82182fd049e4c7191d6fa7bb219065bae114c86c0",
+    "active_iron_pipes_ranked.csv": "b68abe034dfc8e71d3a2090c3c49b8f965a8a7e032df2e7fc3bf5bc21d9bf43a",
+    "all_original_iron_pipes.csv": "904857f2cc9967333e7a234c9efe69bcfd2a615b2493be829343186b995d5bcd",
+    "verification.json": "0e238a2feb86d8c68f66a65aa7e6c785e8de25480745e68c251cf2be588034ac"
+  },
+  "all_outputs_byte_identical": true,
+  "work_units": 38455,
+  "construction_cost_no_future_leaks": 192907258.31,
+  "completion_year_no_future_leaks": 2046,
+  "all_iron_covered": true,
+  "completed_by_2051": true,
+  "historical_public_score_millions": 73.71,
+  "bundle_input_sha256": {
+    "inputs/CMS001_predictions_2027.csv": "01c194da1c12c3d76ad0c8744c63b36cfaa071659de14484496758dd57f2a422",
+    "inputs/F168_curves_2027.npz": "ceb27cd2552da76574fdd1d11c5f72666ccc67d7cda64a36f7f37d2f92536cdc"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "runtime_seconds": 7.591554300044663,
+  "return_code": 0,
+  "stderr_bytes": 0,
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "sklearn": "1.9.0",
+    "xgboost": "3.4.1"
+  },
+  "files": {
+    "xgboost_oof_predictions.csv": {
+      "historical_sha256": "44423a3ba0176bf4a662f493a94a17d33290173830388d11c94a8b3c6b5ae54f",
+      "regenerated_sha256": "4d245a446de41c791a69c8e289b9a25a4dbe66924423956ea95988e7a58ee270",
+      "same_bytes": false,
+      "same_normalized_newlines": true,
+      "rows": 138833,
+      "ordered_keys_and_labels_match": true,
+      "probability_differences": 0,
+      "max_probability_difference": 0.0
+    },
+    "xgboost_calibrated_oof_predictions.csv": {
+      "historical_sha256": "1efb07bd819619c64f9ea8a80c557aa62bd4a42999c1cbb2c070acb90d048663",
+      "regenerated_sha256": "7a374d0b96ebd5565249b4fa303d7e7e69f0b9f7cf6894029cfcc27b867fab4b",
+      "same_bytes": false,
+      "same_normalized_newlines": true,
+      "rows": 138833,
+      "ordered_keys_and_labels_match": true,
+      "probability_differences": 0,
+      "max_probability_difference": 0.0
+    },
+    "xgboost_fold_metrics.csv": {
+      "historical_sha256": "401a21d7a07032d89f193c7709851bb8f65b3caa2f9a32cccde89111f8d7a4cf",
+      "regenerated_sha256": "ccb83f568eb78e128653fd3a2ea5d90f1f0da35ddb15d2248512cd28f3255501",
+      "same_bytes": false,
+      "same_normalized_newlines": true,
+      "max_column_differences": {
+        "test_year": 0.0,
+        "train_start": 0.0,
+        "train_end": 0.0,
+        "calibration_year": 0.0,
+        "training_rows": 0.0,
+        "test_rows": 0.0,
+        "actual_leaks": 0.0,
+        "expected_leaks": 0.0,
+        "mean_probability": 0.0,
+        "actual_leak_rate": 0.0,
+        "brier_score": 0.0,
+        "log_loss": 0.0,
+        "average_precision": 0.0
+      }
+    },
+    "xgboost_run_manifest.json": {
+      "historical_sha256": "79d77ed332fda2175bfb1ecd8501aba282098ff4c841baed38845e06ff86d05a",
+      "regenerated_sha256": "79f7bd52cc86c7cffd39c74c2e49a3bff9a8c1ac07c2e16e184a75e685a43062",
+      "same_bytes": false,
+      "same_normalized_newlines": false,
+      "differing_fields": [
+        "input_path"
+      ]
+    }
+  },
+  "metrics": {
+    "raw": {
+      "historical": {
+        "rows": 138833,
+        "observed": 8586,
+        "expected": 17725.25314085876,
+        "brier": 0.0590418826707439,
+        "log_loss": 0.21868494222288262,
+        "ap": 0.3185013928157749
+      },
+      "regenerated": {
+        "rows": 138833,
+        "observed": 8586,
+        "expected": 17725.25314085876,
+        "brier": 0.0590418826707439,
+        "log_loss": 0.21868494222288262,
+        "ap": 0.3185013928157749
+      },
+      "folds": {
+        "2023": {
+          "historical": {
+            "rows": 37495,
+            "observed": 1824,
+            "expected": 4401.129923074883,
+            "brier": 0.04709445754766935,
+            "log_loss": 0.17687922205710147,
+            "ap": 0.3414702611281885
+          },
+          "regenerated": {
+            "rows": 37495,
+            "observed": 1824,
+            "expected": 4401.129923074883,
+            "brier": 0.04709445754766935,
+            "log_loss": 0.17687922205710147,
+            "ap": 0.3414702611281885
+          }
+        },
+        "2024": {
+          "historical": {
+            "rows": 35671,
+            "observed": 1951,
+            "expected": 4963.258272100182,
+            "brier": 0.04731655144972237,
+            "log_loss": 0.1805515071289362,
+            "ap": 0.4968065049445558
+          },
+          "regenerated": {
+            "rows": 35671,
+            "observed": 1951,
+            "expected": 4963.258272100182,
+            "brier": 0.04731655144972237,
+            "log_loss": 0.1805515071289362,
+            "ap": 0.4968065049445558
+          }
+        },
+        "2025": {
+          "historical": {
+            "rows": 33720,
+            "observed": 1773,
+            "expected": 3758.399435156999,
+            "brier": 0.05700915897643702,
+            "log_loss": 0.22322975885643428,
+            "ap": 0.21023990522991837
+          },
+          "regenerated": {
+            "rows": 33720,
+            "observed": 1773,
+            "expected": 3758.399435156999,
+            "brier": 0.05700915897643702,
+            "log_loss": 0.22322975885643428,
+            "ap": 0.21023990522991837
+          }
+        },
+        "2026": {
+          "historical": {
+            "rows": 31947,
+            "observed": 3038,
+            "expected": 4602.465510526701,
+            "brier": 0.08830179558734848,
+            "log_loss": 0.3055322838815288,
+            "ap": 0.2927041769160757
+          },
+          "regenerated": {
+            "rows": 31947,
+            "observed": 3038,
+            "expected": 4602.465510526701,
+            "brier": 0.08830179558734848,
+            "log_loss": 0.3055322838815288,
+            "ap": 0.2927041769160757
+          }
+        }
+      }
+    },
+    "calibrated": {
+      "historical": {
+        "rows": 138833,
+        "observed": 8586,
+        "expected": 7105.532410425309,
+        "brier": 0.05061320804873693,
+        "log_loss": 0.19893564306918962,
+        "ap": 0.3007728584641658
+      },
+      "regenerated": {
+        "rows": 138833,
+        "observed": 8586,
+        "expected": 7105.532410425309,
+        "brier": 0.05061320804873693,
+        "log_loss": 0.19893564306918962,
+        "ap": 0.3007728584641658
+      },
+      "folds": {
+        "2023": {
+          "historical": {
+            "rows": 37495,
+            "observed": 1824,
+            "expected": 2719.322578788322,
+            "brier": 0.037580564557589125,
+            "log_loss": 0.13837181112512104,
+            "ap": 0.42738892528313566
+          },
+          "regenerated": {
+            "rows": 37495,
+            "observed": 1824,
+            "expected": 2719.322578788322,
+            "brier": 0.037580564557589125,
+            "log_loss": 0.13837181112512104,
+            "ap": 0.42738892528313566
+          }
+        },
+        "2024": {
+          "historical": {
+            "rows": 35671,
+            "observed": 1951,
+            "expected": 1620.4352837463066,
+            "brier": 0.0378181943912632,
+            "log_loss": 0.1376763901676274,
+            "ap": 0.47786462456256246
+          },
+          "regenerated": {
+            "rows": 35671,
+            "observed": 1951,
+            "expected": 1620.4352837463066,
+            "brier": 0.0378181943912632,
+            "log_loss": 0.1376763901676274,
+            "ap": 0.47786462456256246
+          }
+        },
+        "2025": {
+          "historical": {
+            "rows": 33720,
+            "observed": 1773,
+            "expected": 1157.2639419121338,
+            "brier": 0.046367919312085205,
+            "log_loss": 0.20935219669727775,
+            "ap": 0.2094291841650439
+          },
+          "regenerated": {
+            "rows": 33720,
+            "observed": 1773,
+            "expected": 1157.2639419121338,
+            "brier": 0.046367919312085205,
+            "log_loss": 0.20935219669727775,
+            "ap": 0.2094291841650439
+          }
+        },
+        "2026": {
+          "historical": {
+            "rows": 31947,
+            "observed": 3038,
+            "expected": 1608.5106059785453,
+            "brier": 0.08467653280775117,
+            "log_loss": 0.32742262152273294,
+            "ap": 0.1666696237231439
+          },
+          "regenerated": {
+            "rows": 31947,
+            "observed": 3038,
+            "expected": 1608.5106059785453,
+            "brier": 0.08467653280775117,
+            "log_loss": 0.32742262152273294,
+            "ap": 0.1666696237231439
+          }
+        }
+      }
+    }
+  },
+  "benchmark": "Amy Sim XGBoost first-leak temporal benchmark",
+  "platform": "Windows x64",
+  "command": [
+    "python",
+    "-B",
+    "scripts/run_xgboost_benchmark.py",
+    "--input",
+    "<authorized-CRLF-master.csv>",
+    "--output-dir",
+    "<fresh-output-dir>",
+    "--run"
+  ],
+  "master_git_sha256": "f7a37ed1ff5f61e66f08de039fca9252d0d4ddef77ebeb0c145687bb3bdc4b74",
+  "historical_training_input_sha256": "f39b7a3e9beb4955ac4f59a77e80d668ef0ea681b013f9cd8aaa259d86161015",
+  "original_script_sha256": "199ead59d20f6a91566e291ebd05345715c396bc51dc26554df1824e62026b9f",
+  "input_line_endings": "CRLF",
+  "test_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "limitations": [
+    "CSV raw digests differ from the Git copies solely due to CRLF output.",
+    "The historical runner records an absolute input path; this is the only differing manifest field.",
+    "No claim of reproducibility on other platforms or dependencies, or that 2026 was an untouched holdout.",
+    "Results apply to Amy Sim’s standalone XGBoost procedures. Team ensemble and F168 were not trained or evaluated."
+  ]
+}
