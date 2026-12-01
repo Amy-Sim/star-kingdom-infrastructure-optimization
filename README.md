@@ -9,7 +9,7 @@ The academic team scheduled circular work areas under a $10M annual allocation w
 
 ## My Contributions
 
-**Machine learning and statistical evaluation.** As Amy Sim, I developed the standalone XGBoost first-leak benchmark, including expanding-window out-of-fold evaluation, a prior-year probability calibration procedure, and comparisons of discrimination, probability error, and expected leak counts.
+**Machine learning and statistical evaluation.** I developed the standalone XGBoost first-leak benchmark, including expanding-window out-of-fold evaluation, a prior-year probability calibration procedure, and comparisons of discrimination, probability error, and expected leak counts.
 
 **Post-project engineering and reproducibility.** I preserved the academic evidence, built portable commands for the three workflows, and added input fingerprints, isolated run outputs, and regression tests. I also fixed two simulator defects involving half-cent rounding and exact budget affordability.
 
@@ -48,7 +48,7 @@ The calibrated procedure had lower pooled Brier and log loss, and lower pooled a
 
 ## Construction planning and team contributions
 
-- **Amy Sim** developed the standalone XGBoost leak classifier and its temporal validation and calibration workflow. The team evaluated its predictions alongside **Ryota Sato's CatBoost** and **Mar Nacianceno's LightGBM**. Their equal-weight ensemble is team work with separate evaluation evidence.
+- I developed the standalone XGBoost leak classifier and its temporal validation and calibration workflow. The team evaluated its predictions alongside **Ryota Sato's CatBoost** and **Mar Nacianceno's LightGBM**. Their equal-weight ensemble is team work with separate evaluation evidence.
 - **F168**, the team's survival-model stack, estimates when a pipe may leak. **CMS001** estimates conditional repair severity and combines CatBoost, mean-corrected log random forest, and mean-corrected log LightGBM contributions from **Takito Kobayashi, Anthony Fesenko, and Rion Oyama**. These two forecasts feed the academic planning pipeline. The standalone XGBoost benchmark follows a separate evaluation path.
 - The team combined frozen F168 and CMS001 forecasts in `02_OVERLAP_CREDIT`, which prioritizes work using forecast risk, repair severity, construction cost, and overlap. Regional geometry studies refined circles through moves, splits, and same-year merges. G17 applies one additional same-year merge to its G08 predecessor.
 - Validation uses full endpoint containment, annual budget carryover, and head-of-line blocking. The corrected construction charge is `100 + surface_rate * area**0.85 + 200 * unreplaced_length`, rounded at the work-unit level. [Construction rules](docs/construction_rules.md)
@@ -84,6 +84,6 @@ For the benchmark, frozen-order replay, or G17 validation, use the [workflow gui
 
 ## Limitations and acknowledgments
 
-This portfolio reproduces the frozen order and validates an existing G17 schedule. Several historical geometry scripts and full retraining inputs are unavailable, so generating G17 from raw inputs remains outside the verified scope. The official evaluator was not rerun, and private results are unverified. Restricted master data, the original frozen replay bundle, and submission geometry must be supplied through authorized local access. Amy Sim’s original XGBoost implementation is included and hash-verified before use.
+This portfolio reproduces the frozen order and validates an existing G17 schedule. Several historical geometry scripts and full retraining inputs are unavailable, so generating G17 from raw inputs remains outside the verified scope. The official evaluator was not rerun, and private results are unverified. Restricted master data, the original frozen replay bundle, and submission geometry must be supplied through authorized local access. My original XGBoost implementation is included and hash-verified before use.
 
-Thanks to the Star Kingdom academic team for the model, geometry, and evaluation work. The owner authorized publication of the selected portfolio materials. The release excludes the restricted underlying assets. [Release checklist](docs/release_checklist.md)
+Thanks to the Star Kingdom academic team for the model, geometry, and evaluation work. 
